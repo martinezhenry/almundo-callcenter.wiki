@@ -1,1 +1,1 @@
-Aplicación de Call Center para atendender llamadas 
+Esta aplicación resuelve el requerimeinto de un Call Center que tiene una capacidad de 10 llamadas concurrentes y la asignación de empleados según la prioridad que se le designen según el Rol o Cargo que el empleado tenga.
